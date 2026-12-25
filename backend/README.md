@@ -12,7 +12,7 @@ Backend of **MessMate**, a hostel mess management system. Students see the menu,
 
 | Admin: rooms and beds | Complaint board | Notifications |
 |---|---|---|
-| ![Rooms](docs/admin-room-board.png) | ![Complaints](docs/admin-complaint-board.png) | ![Notifications](docs/admin-announcement.png) |
+| ![Rooms](docs/admin-room-board.png) | ![Complaints](docs/admin-complaint-board.png) | ![Notifications](docs/admin-announcement.png) |![Test](./docs/admin-dashboard.png)
 
 ## Features
 
