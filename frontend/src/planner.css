@@ -1,0 +1,46 @@
+.planner-bar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 18px; }
+.week-label { font-size: 18px; }
+
+.plan-btn {
+  border: none; background: var(--card); color: var(--ink); padding: 12px 22px;
+  border-radius: 30px; cursor: pointer; font-weight: 500; font-size: 15px; box-shadow: var(--shadow);
+}
+.plan-btn:hover { background: var(--tint); }
+
+.dish-panel {
+  background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 18px 20px; margin-bottom: 20px;
+}
+.dish-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.dish-chip {
+  border: none; background: var(--tint); color: var(--primary-dark); padding: 8px 16px;
+  border-radius: 30px; cursor: pointer; font-size: 14px; font-weight: 500;
+}
+.dish-chip:hover { background: var(--primary); color: #fff; }
+
+.planner-table td { min-width: 210px; }
+.planner-table th small, .planner-table td.day small {
+  display: block; font-weight: 400; font-size: 12px; color: var(--muted);
+}
+
+.plan-box {
+  width: 100%; padding: 10px; font-size: 15px; resize: vertical; outline: none;
+  border: 2px solid color-mix(in srgb, var(--ink) 12%, transparent);
+  border-radius: 12px; background: var(--card); color: var(--ink);
+}
+.plan-box:focus, .plan-box.active { border-color: var(--primary); }
+.star { display: flex; align-items: center; gap: 6px; font-size: 13px; margin-top: 6px; color: var(--muted); cursor: pointer; }
+
+.save-bar {
+  position: sticky; bottom: 12px; z-index: 5; margin-top: 20px; padding: 14px 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  background: var(--card); border-radius: var(--radius); box-shadow: 0 -4px 24px rgba(0, 0, 0, 0.12);
+}
+.status-msg.ok { color: #1f9d63; font-weight: 500; }
+.status-msg.error { color: #e63946; font-weight: 500; }
+.save-big {
+  border: none; background: var(--primary); color: #fff; padding: 14px 34px;
+  border-radius: 30px; font-size: 16px; font-weight: 600; cursor: pointer;
+}
+.save-big:hover { background: var(--primary-dark); }
+.save-big:disabled { opacity: 0.45; cursor: not-allowed; }

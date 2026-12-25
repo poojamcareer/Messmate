@@ -1,0 +1,37 @@
+.tomorrow { margin-top: 44px; }
+.tomorrow-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+.tomorrow-head h2 { font-size: 26px; }
+.for-pill {
+  background: var(--primary); color: #fff; font-size: 12px; font-weight: 600;
+  padding: 5px 14px; border-radius: 20px;
+}
+
+.tomorrow-note {
+  background: color-mix(in srgb, var(--primary) 10%, var(--card));
+  border-left: 4px solid var(--primary);
+  padding: 12px 16px; border-radius: 12px; font-size: 14px; margin: 14px 0 22px;
+}
+.tomorrow-note.closed {
+  background: color-mix(in srgb, #e63946 10%, var(--card));
+  border-left-color: #e63946;
+}
+
+.tomorrow-grid {
+  display: grid; gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+.tmeal {
+  background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 22px; border: 2px dashed color-mix(in srgb, var(--primary) 45%, transparent);
+}
+.tmeal.is-skipped { border-style: solid; border-color: #1f9d63; }
+
+.skip-tomorrow {
+  width: 100%; border: none; padding: 12px; border-radius: 30px;
+  font-weight: 600; cursor: pointer; background: var(--primary); color: #fff;
+}
+.skip-tomorrow:hover { background: var(--primary-dark); }
+.skip-tomorrow.undo {
+  background: color-mix(in srgb, #1f9d63 16%, var(--card)); color: #1f9d63;
+}
+.skip-tomorrow:disabled { opacity: 0.55; cursor: not-allowed; }
