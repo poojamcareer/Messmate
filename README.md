@@ -8,11 +8,11 @@ Backend of **MessMate**, a hostel mess management system. Students see the menu,
 
 | Student: today and tomorrow | Admin: headcount | Admin: weekly planner |
 |---|---|---|
-| ![Student](docs/students-dashboard.png) | ![Overview](docs/admin-dashboard.png) | ![Planner](docs/admin-weekly-planner.png) |
+| ![Student](backend/docs/students-dashboard.png) | ![Overview](backend/docs/admin-dashboard.png) | ![Planner](backend/docs/admin-weekly-planner.png) |
 
 | Admin: rooms and beds | Complaint board | Notifications |
 |---|---|---|
-| ![Rooms](docs/admin-room-board.png) | ![Complaints](docs/admin-complaint-board.png) | ![Notifications](docs/admin-announcement.png) |
+| ![Rooms](backend/docs/admin-room-board.png) | ![Complaints](backend/docs/admin-complaint-board.png) | ![Notifications](backend/docs/admin-announcement.png) |
 
 ## Features
 
