@@ -4,7 +4,7 @@ The React frontend of **MessMate**, a hostel mess management system. Students us
 
 > **Live demo:** _add your link here_ · **Backend repo:** _add your link here_
 
-![Student](docs/screenshots/student-today.png)
+![Student](docs/students-dashboard.png)
 
 ## Tech stack
 
