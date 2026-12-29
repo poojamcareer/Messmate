@@ -1,8 +1,8 @@
-# ---- Step 1: build the jar ----
-FROM eclipse-temurin:21-jdk AS build
+# ---- Step 1: build the jar (this image already contains Maven and Java 21) ----
+FROM maven:3-eclipse-temurin-21 AS build
 WORKDIR /app
 COPY . .
-RUN chmod +x mvnw && ./mvnw -q -DskipTests package
+RUN mvn -q -B -DskipTests package
 
 # ---- Step 2: run it ----
 FROM eclipse-temurin:21-jre
