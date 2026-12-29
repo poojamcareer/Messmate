@@ -2,7 +2,7 @@
 
 Backend of **MessMate**, a hostel mess management system. Students see the menu, skip meals the day before, like and comment on meals, post complaints and get notifications. The mess admin plans the weekly menu, adds students to beds, sees the exact headcount for the kitchen and answers complaints and feedback.
 
-> **Live demo:** _add your link here_ · **Frontend repo:** _add your link here_
+> **Live demo:** https://hostelmessmate.netlify.app/·
 
 ## Screenshots
 
